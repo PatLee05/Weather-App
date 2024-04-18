@@ -8,8 +8,21 @@ class WeatherConditionWidget extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final iconToShow = Icons.__________ // TODO(you): Choose an appropriate icon based on condition
-    final textToShow = // TODO(you): Generate appropriate text to show based on condition 
+    // TODO(you): Choose an appropriate icon based on condition
+    final iconToShow;
+    switch (condition) {
+      case WeatherCondition.gloomy: iconToShow = Icons.cloud;
+      case WeatherCondition.sunny: iconToShow = Icons.sunny;
+      case WeatherCondition.rainy: iconToShow = Icons.cloudy_snowing;
+    }
+
+    // TODO(you): Generate appropriate text to show based on condition 
+    final textToShow;
+    switch (condition) {
+      case WeatherCondition.gloomy: textToShow = " Gloomy";
+      case WeatherCondition.sunny: textToShow = " Sunny";
+      case WeatherCondition.rainy: textToShow = " Rainy";
+    }
 
     return Row(
       mainAxisAlignment: MainAxisAlignment.center,

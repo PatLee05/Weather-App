@@ -23,7 +23,7 @@ class CurrentWeather extends StatelessWidget {
                 padding:  EdgeInsets.all(16.0)
               ),
               const SpaceNeedleInACircle(),
-              BigTemp(tempInFarenheit),
+              BigTemp(),
               WeatherConditionWidget(condition),
             ]
           )
@@ -34,7 +34,12 @@ class CurrentWeather extends StatelessWidget {
 
   // TODO(you): Write this method
   Color _backgroundColorForCondition(WeatherCondition condition){
-
+      // return Color.fromARGB(255, 51, 51, 51);
+      switch (condition) {
+         case WeatherCondition.gloomy: return Color.fromARGB(255, 177, 177, 185);
+         case WeatherCondition.sunny: return Color.fromARGB(255, 255, 238, 128);
+         case WeatherCondition.rainy: return Color.fromARGB(255, 198, 229, 240);
+      };
   }
 
 }
