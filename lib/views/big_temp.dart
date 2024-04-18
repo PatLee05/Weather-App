@@ -1,9 +1,11 @@
 import 'package:flutter/material.dart';
+import 'package:weather/providers/weather_provider.dart';
 
 class BigTemp extends StatelessWidget {
-  final int tempInFarenheit = 36;
+
   // TODO(you): write a constructor (hint: look at the other views in this directory)
-  // const
+  const BigTemp(this.tempInFarenheit, {super.key});
+  final int tempInFarenheit;
 
   @override
   Widget build(BuildContext context) {
