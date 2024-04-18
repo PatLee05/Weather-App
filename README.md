@@ -1,11 +1,11 @@
 # Weather
 
 ## Student Information
-Name:
+Name: Patricia Lee
 
-CSE netid:
+CSE netid: patlee08
 
-email:
+email: patlee08@cs.washington.edu
 
 ## Resources Used
 Cite anything (website or other resource) or anyone that assisted you in creating your solution to this assignment.
