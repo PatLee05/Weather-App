@@ -25,7 +25,8 @@ class _LiveWeatherState extends State<LiveWeather> {
   Widget build(BuildContext context) {
     return Consumer<WeatherProvider>(
       builder: (context, weatherProvider, child) {
-        return Scaffold(
+        if (weatherProvider.hasUpdated) {         
+          return Scaffold(
           // backgroundColor: _backgroundColorForCondition(condition),
           backgroundColor: _backgroundColorForCondition(weatherProvider.condition),
           body: SingleChildScrollView(child:
@@ -44,6 +45,19 @@ class _LiveWeatherState extends State<LiveWeather> {
             )
           )
         );
+        } else {
+          return const Stack(
+          children: [
+            Scaffold(
+              body: Text('Weather has not been updated. Please wait...'),
+            ),
+            
+            Center(
+              child: CircularProgressIndicator(),
+            ),
+          ],
+          );
+        }
       }
     );
   }

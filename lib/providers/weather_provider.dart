@@ -14,4 +14,8 @@ class WeatherProvider extends ChangeNotifier {
     update = true;
     notifyListeners();
   }
+
+  bool get hasUpdated {
+    return update;
+  }
 }

@@ -18,6 +18,7 @@ class BigTemp extends StatelessWidget {
         "${tempInFarenheit} °F",
         style: TextStyle(fontSize: 36,
         fontWeight: FontWeight.bold),
+        semanticsLabel: 'Temperature: ${tempInFarenheit} fahrenheit',
       )
     );
 

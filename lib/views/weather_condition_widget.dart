@@ -30,7 +30,8 @@ class WeatherConditionWidget extends StatelessWidget {
         Icon(iconToShow),
         Text(
           textToShow,
-          style: TextStyle(fontSize: 24)
+          style: TextStyle(fontSize: 24),
+          semanticsLabel: textToShow,
         ),
       ]
     );

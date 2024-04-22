@@ -20,24 +20,12 @@ class WeatherApp extends StatelessWidget {
     //   home: CurrentWeather()
     // );
 
-    return ChangeNotifierProvider(
+  return ChangeNotifierProvider(
       create: (context) => WeatherProvider(),
-      child: (WeatherProvider.update ? 
+      child: 
         const MaterialApp(
           home: LiveWeather()
         )
-       :
-        const Stack(
-          children: [
-            Scaffold(
-              body: Text('Loading...'),
-            ),
-            
-            Center(
-              child: CircularProgressIndicator(),
-            ),
-          ],
-      )
-    ));
+    );
   }
 }
