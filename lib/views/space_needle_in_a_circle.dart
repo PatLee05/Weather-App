@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-// import '../assets/spaceneedle.jpeg';
 
 class SpaceNeedleInACircle extends StatelessWidget {
   const SpaceNeedleInACircle({super.key});
@@ -14,12 +13,10 @@ class SpaceNeedleInACircle extends StatelessWidget {
       children: [ClipOval (
         // clipper: myClipper(),
         child: Semantics(
-          label: 'Image of Space Needle',
+          label: 'Space Needle',
           
             child: Expanded(
               child: Align(
-                // heightFactor: 0.9,
-                // widthFactor: 1,
                 child: Image.asset('assets/spaceneedle.jpeg',
                 fit: BoxFit.fill,
                 height: 400,

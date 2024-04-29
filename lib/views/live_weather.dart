@@ -8,7 +8,6 @@ import 'package:weather/views/big_temp.dart';
 import 'package:weather/views/space_needle_in_a_circle.dart';
 import 'package:weather/views/weather_condition_widget.dart';
 import 'package:weather/weather_conditions.dart';
-import 'package:http/http.dart' as http;
 
 class LiveWeather extends StatefulWidget {
   const LiveWeather({super.key});

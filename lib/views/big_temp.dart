@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:weather/providers/weather_provider.dart';
 
 class BigTemp extends StatelessWidget {
 
@@ -12,10 +11,8 @@ class BigTemp extends StatelessWidget {
     // TODO(you): return a widget or widget tree that shows the temperature in big text
 
     return Center(
-      // mainAxisAlignment: MainAxisAlignment.center,
       child: Text(
-        // tempInFarenheit.toString(),
-        "${tempInFarenheit} °F",
+        '${tempInFarenheit} °F',
         style: TextStyle(fontSize: 36,
         fontWeight: FontWeight.bold),
         semanticsLabel: 'Temperature: ${tempInFarenheit} fahrenheit',

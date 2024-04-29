@@ -19,9 +19,9 @@ class WeatherConditionWidget extends StatelessWidget {
     // TODO(you): Generate appropriate text to show based on condition 
     final textToShow;
     switch (condition) {
-      case WeatherCondition.gloomy: textToShow = " Gloomy";
-      case WeatherCondition.sunny: textToShow = " Sunny";
-      case WeatherCondition.rainy: textToShow = " Rainy";
+      case WeatherCondition.gloomy: textToShow = ' Gloomy';
+      case WeatherCondition.sunny: textToShow = ' Sunny';
+      case WeatherCondition.rainy: textToShow = ' Rainy';
     }
 
     return Row(
