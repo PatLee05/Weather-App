@@ -26,7 +26,6 @@ class _LiveWeatherState extends State<LiveWeather> {
       builder: (context, weatherProvider, child) {
         if (weatherProvider.hasUpdated) {         
           return Scaffold(
-          // backgroundColor: _backgroundColorForCondition(condition),
           backgroundColor: _backgroundColorForCondition(weatherProvider.condition),
           body: SingleChildScrollView(child:
             Center(child: 
