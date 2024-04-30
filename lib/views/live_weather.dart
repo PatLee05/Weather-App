@@ -81,7 +81,6 @@ class _LiveWeatherState extends State<LiveWeather> {
     super.dispose();
   }
 
-  // SHOULD WE COPY THIS TOO?
   Color _backgroundColorForCondition(WeatherCondition condition){
       // return Color.fromARGB(255, 51, 51, 51);
       switch (condition) {
